@@ -1,15 +1,19 @@
 <div align="center">
 
+<a href="https://creative-pulse.personal-766d807164.workers.dev/" title="Creative Pulse · ライブ表示を開く">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <img src="./hero-light.svg" width="100%" alt="Nicolas Ogoshi — Product Manager / Creative Director · Japan">
+  <source media="(prefers-color-scheme: dark)" srcset="https://creative-pulse.personal-766d807164.workers.dev/hero-dark.svg">
+  <img src="https://creative-pulse.personal-766d807164.workers.dev/hero-light.svg" width="100%" alt="Nicolas Ogoshi — Product Manager / Creative Director · Japan · Creative Pulse">
 </picture>
+</a>
 
 どこまでをデザインし、どこからを使う人に委ねるか。
 
 迷わず使える一貫性と、自分のやり方を見つけられる余白。そのバランスを、デザインと技術の両面から探っています。
 
 *I design products that feel familiar from the start and leave room for people to make them their own.*
+
+<sub>[View live activity ↗](https://creative-pulse.personal-766d807164.workers.dev/)</sub>
 
 **[katala.org](https://katala.org)**
 
