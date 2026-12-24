@@ -14,6 +14,7 @@
 **[katala.org](https://katala.org)**
 
 <a href="https://x.com/n__1co" title="X"><img src="./icons/x.svg" width="36" height="36" alt="X"></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/n__1co/" title="Instagram"><img src="./icons/instagram.svg" width="36" height="36" alt="Instagram"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/nicolas-hidemaru-ogoshi/" title="LinkedIn"><img src="./icons/linkedin.svg" width="36" height="36" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://www.wantedly.com/id/nicolas_ogoshi" title="Wantedly"><img src="./icons/wantedly.svg" width="36" height="36" alt="Wantedly"></a>&nbsp;&nbsp;
 <a href="https://www.facebook.com/nicolas.hidemaru" title="Facebook"><img src="./icons/facebook.svg" width="36" height="36" alt="Facebook"></a>&nbsp;&nbsp;
