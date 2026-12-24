@@ -48,8 +48,8 @@
 
 ### GitHub Activity
 
-<img src="./stats.svg" width="410" alt="GitHub contributions over the past 365 days" />
-<img src="./languages.svg" width="410" alt="Top languages by code size in owned repositories" />
+<img src="https://listening-desk.personal-766d807164.workers.dev/stats.svg" width="410" alt="GitHub contributions over the past 365 days" />
+<img src="https://listening-desk.personal-766d807164.workers.dev/languages.svg" width="410" alt="Top languages by code size in owned repositories" />
 
 <sub>Updated daily · Language shares include private and archived repositories, excluding forks.</sub>
 
