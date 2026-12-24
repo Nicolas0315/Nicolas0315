@@ -29,6 +29,23 @@
 ![Figma, Notion, VS Code, Git, GitHub, PowerShell, Python, SQLite](https://skillicons.dev/icons?i=figma,notion,vscode,git,github,powershell,py,sqlite&theme=dark)<br>
 ![TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js, Rust, Go](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite,nodejs,rust,go&theme=dark)
 
+<!-- listening:start -->
+### On Repeat
+
+<a href="https://open.spotify.com/user/nicolas2525mix"><img src="https://raw.githubusercontent.com/Nicolas0315/Nicolas0315/listening-now/now.svg" width="620" alt="Spotify · Nicolas / にこらす"></a>
+
+<sub>Top tracks &amp; artists · Last 4 weeks</sub>
+
+<table>
+<tr><th></th><th align="left">Track</th><th align="left">Artist ranking</th></tr>
+<tr><td><a href="https://open.spotify.com/track/5ODwMwLtWtIidqySNMrjX9"><img src="https://i.scdn.co/image/ab67616d0000485145ffab82a069303ed5d41e86" width="52" alt="Running Water"></a></td><td align="left"><b><a href="https://open.spotify.com/track/5ODwMwLtWtIidqySNMrjX9">Forest River</a></b><br><sub><a href="https://open.spotify.com/artist/4jsAEGrVJtzzmF8baeNHy6">Wild Ambience</a></sub></td><td align="left">01　<a href="https://open.spotify.com/artist/3VPAYGu57Ri4t41diapqn8">Relaxing Orgel</a></td></tr>
+<tr><td><a href="https://open.spotify.com/track/0Y9Bf2EoNALCkN9htU4vq3"><img src="https://i.scdn.co/image/ab67616d000048513521898cf84ffd62f969dd8d" width="52" alt="スリーピング・ベイビー～おやすみ赤ちゃん"></a></td><td align="left"><b><a href="https://open.spotify.com/track/0Y9Bf2EoNALCkN9htU4vq3">ねむれ赤ちゃん&#65288;Rock A Bye Baby&#41;</a></b><br><sub><a href="https://open.spotify.com/artist/3VPAYGu57Ri4t41diapqn8">Relaxing Orgel</a></sub></td><td align="left">02　<a href="https://open.spotify.com/artist/3LBeTl00bT5IUdyAKfTZxx">Little Teddy</a></td></tr>
+<tr><td><a href="https://open.spotify.com/track/1cBb28tchRDSMk5odUIN8N"><img src="https://i.scdn.co/image/ab67616d000048513521898cf84ffd62f969dd8d" width="52" alt="スリーピング・ベイビー～おやすみ赤ちゃん"></a></td><td align="left"><b><a href="https://open.spotify.com/track/1cBb28tchRDSMk5odUIN8N">ゆりかごのうた</a></b><br><sub><a href="https://open.spotify.com/artist/3VPAYGu57Ri4t41diapqn8">Relaxing Orgel</a></sub></td><td align="left">03　<a href="https://open.spotify.com/artist/0bgZHXns0Wa1V0f1ih4uOk">Tommy Twinkle</a></td></tr>
+<tr><td><a href="https://open.spotify.com/track/1nwPMRDV27dkQVJLRSir1C"><img src="https://i.scdn.co/image/ab67616d000048513521898cf84ffd62f969dd8d" width="52" alt="スリーピング・ベイビー～おやすみ赤ちゃん"></a></td><td align="left"><b><a href="https://open.spotify.com/track/1nwPMRDV27dkQVJLRSir1C">シューベルトの子守唄</a></b><br><sub><a href="https://open.spotify.com/artist/3VPAYGu57Ri4t41diapqn8">Relaxing Orgel</a></sub></td><td align="left">04　<a href="https://open.spotify.com/artist/1OYYgvoQMVHpU1HgW0ZduV">Bae Bee</a></td></tr>
+<tr><td><a href="https://open.spotify.com/track/1zEOO8Z6f11NYHGyT62DRh"><img src="https://i.scdn.co/image/ab67616d000048513521898cf84ffd62f969dd8d" width="52" alt="スリーピング・ベイビー～おやすみ赤ちゃん"></a></td><td align="left"><b><a href="https://open.spotify.com/track/1zEOO8Z6f11NYHGyT62DRh">くまのプーさん&#65374;&#12300;くまのプーさん&#12301;より</a></b><br><sub><a href="https://open.spotify.com/artist/3VPAYGu57Ri4t41diapqn8">Relaxing Orgel</a></sub></td><td align="left">05　<a href="https://open.spotify.com/artist/12Zo7n6tSunkRs9H8cyTtW">Nanny Notes</a></td></tr>
+</table>
+<!-- listening:end -->
+
 ### GitHub Activity
 
 <img src="./stats.svg" width="410" alt="GitHub contributions over the past 365 days" />
