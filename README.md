@@ -33,6 +33,14 @@
 ![Figma, Notion, VS Code, Git, GitHub, PowerShell, Python, SQLite](https://skillicons.dev/icons?i=figma,notion,vscode,git,github,powershell,py,sqlite&theme=dark)<br>
 ![TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js, Rust, Go](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite,nodejs,rust,go&theme=dark)
 
+### Creative Universe
+
+<a href="https://creative-pulse.personal-766d807164.workers.dev/universe"><img src="https://creative-pulse.personal-766d807164.workers.dev/studio.svg" width="100%" alt="Creative Universe · Machine signals, AI Orchestra and today’s Creative DNA"></a>
+
+<sub>端末の光、AIの波、日々の紋章。Soundscape の色をまとった空に、あなたの光をひとつ。</sub>
+
+[✦ Send a Pulse ↗](https://creative-pulse.personal-766d807164.workers.dev/universe)　·　[今日の Creative DNA](https://creative-pulse.personal-766d807164.workers.dev/dna.svg)
+
 <!-- listening:start -->
 ### On Repeat
 
