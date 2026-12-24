@@ -18,6 +18,7 @@
 <a href="https://www.wantedly.com/id/nicolas_ogoshi" title="Wantedly"><img src="./icons/wantedly.svg" width="36" height="36" alt="Wantedly"></a>&nbsp;&nbsp;
 <a href="https://www.facebook.com/nicolas.hidemaru" title="Facebook"><img src="./icons/facebook.svg" width="36" height="36" alt="Facebook"></a>&nbsp;&nbsp;
 <a href="https://do-gu.niwa.dev/@Nicolas0315" title="DO-GU"><img src="./icons/do-gu.svg" width="36" height="36" alt="DO-GU"></a>&nbsp;&nbsp;
+<a href="https://discord.com/users/259231974760120321" title="Discord"><img src="./icons/discord.svg" width="36" height="36" alt="Discord"></a>&nbsp;&nbsp;
 <a href="https://open.spotify.com/user/nicolas2525mix" title="Spotify"><img src="./icons/spotify.svg" width="36" height="36" alt="Spotify"></a>
 
 ### Tools & Stack
