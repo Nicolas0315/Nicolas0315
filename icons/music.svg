@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="70" viewBox="0 0 960 70"><rect width="960" height="70" fill="#1429cf"/><style>@media(prefers-reduced-motion:no-preference){.trace{animation:trace 7s ease-in-out infinite}@keyframes trace{0%,35%{stroke-dashoffset:54}75%,100%{stroke-dashoffset:-960}}}</style>
+<text x="24" y="46" fill="#dcff78" font-family="monospace" font-weight="bold" font-size="24">03 /</text>
+<text x="106" y="48" fill="white" font-family="Arial,sans-serif" font-size="38" letter-spacing="-1.4" font-weight="900">SOUNDSCAPE</text>
+<text x="938" y="44" text-anchor="end" font-family="monospace" font-size="19" fill="#dcff78">SPOTIFY ↗</text>
+<path d="M0 68H960" stroke="#899dff"/><path d="M0 68H960" class="trace" stroke="#deff77" stroke-width="3" stroke-dasharray="54 960" stroke-dashoffset="54"/></svg>
